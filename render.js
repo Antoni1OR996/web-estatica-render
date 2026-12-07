@@ -6,6 +6,6 @@ function saludo() {
         return;
     }
 
-    document.body.innerHTML = `<p>Bienvenido ${nombre}!</p>`
+    document.getElementById("saludo").innerHTML = `<p>Bienvenido ${nombre}!</p>`
 
 }
